@@ -1,14 +1,17 @@
 # Installasi AJN Framework
 Ubah <project-folder> dengan nama folder sesuai nama folder project. Jika sudah online atau disimpan di folder utama (public_html, www_root, htdocs) atur saja `RewriteBase /`
-1. Setting `.htaccess` di folder utama
+
+
+## Setting `.htaccess` di folder utama
 ```
 RewriteBase /<project-folder>/
 ```
-2. Setting Default Website di file `<project-folder>/_system/config/website.php`
+## Setting Default Website di file `<project-folder>/_system/config/website.php`
 ```
 define('SITE_DIR', '<project-folder>');
 ```
-3. Setting Database di file `<project-folder>/_system/config/database.php`
+
+## Setting Database di file `<project-folder>/_system/config/database.php`
 ```
 // The name of the database
 define('DB_NAME', '');
