@@ -1,6 +1,4 @@
-# AJN Framework
-
-## Installasi
+# Installasi AJN Framework
 Ubah <project-folder> dengan nama folder sesuai nama folder project. Jika sudah online atau disimpan di folder utama (public_html, www_root, htdocs) atur saja `RewriteBase /`
 1. Setting `.htaccess` di folder utama
 ```
