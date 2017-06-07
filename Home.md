@@ -15,6 +15,6 @@
 * Mengelola Template
 * Menggunakan Plugin
 
-# Tutorial Backend (Administrator )
+# Tutorial Backend (Administrator)
 * Memulai Setup
 * Membuat Modul
