@@ -6,7 +6,7 @@ Untuk tahapan instalasi. Silahkan lakukan clone atau download master project AJN
 * Ubah <project-folder> dengan nama folder sesuai nama folder project
 
 ## Setting Website
-1. `.htaccess` file
+**1. `.htaccess` file**
 ```
 RewriteBase /<project-folder>/
 ```
@@ -15,7 +15,7 @@ Note: Jika disimpan di root utama (public_html atau htdocs atau www atau yang la
 ```
 RewriteBase /myweb/
 ```
-2. `website.php` file
+**2. `website.php` file**
 ```
 define('SITE_DIR', '<project-folder>');
 ```
