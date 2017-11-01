@@ -1,10 +1,10 @@
 ## Memulai
-* Instalasi
-* Struktur Direktori
-* Konfigurasi
-* Module
-* REST API (Web Service)
-* Plugin
+* [Instalasi](https://github.com/arijulianto/ajn-framework/wiki/Instalasi)
+* [Struktur Direktori](https://github.com/arijulianto/ajn-framework/wiki/Struktur-Direktori)
+* [Konfigurasi](https://github.com/arijulianto/ajn-framework/wiki/Konfigurasi)
+* [Module](https://github.com/arijulianto/ajn-framework/wiki/Module)
+* [REST API (Web Service)](https://github.com/arijulianto/ajn-framework/wiki/REST-API-(Web-Service))
+* [Plugin](https://github.com/arijulianto/ajn-framework/wiki/Plugin)
 * Administrator
 * Tutorial Frontend (Website)
 
