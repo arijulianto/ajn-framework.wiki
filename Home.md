@@ -1,7 +1,7 @@
 AJN Framework adalah framework untuk website dengan menggunakan bahasa pemrograman PHP. AJN Framework berbeda dengan framework yang sudah beredar seperti CI, Laravel, dll. AJN Framework menggunakan konsep module, bukan dengan konsep MVC sehingga developer dibuat lebih leluasa karena bekerja persis seperti naive coding namun sudah memiliki library dan struktur yang diperlukan dalam development.
 
 # Memulai
-* Instalasi
+* [Instalasi](https://github.com/arijulianto/ajn-framework/wiki/Instalasi)
 * Struktur Direktori
 * Konfigurasi
 * Module
