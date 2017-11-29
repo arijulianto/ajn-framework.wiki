@@ -11,6 +11,7 @@ Untuk tahapan instalasi. Silahkan lakukan clone atau download master project AJN
 RewriteBase /<project-folder>/
 ```
 Ubah file `.htaccess` pada baris `RewritePath` ubah `ajn-framework` dengan nama folder sesuai project Anda.
+
 Note: Jika disimpan di root utama (public_html atau htdocs atau www atau yang lainnya) cukup gunakan `/` pada `RewritePath`, misalnya seperti berikut
 ```
 RewriteBase /myweb/
