@@ -23,7 +23,6 @@ AJN Framework dibangun dari beberapa file dan folder yang mana ada folder untuk 
 + _system
   + config
     - database.php
-    - webservice.php
     - website.php
   + core
     - administrator.php
