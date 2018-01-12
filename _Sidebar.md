@@ -1,4 +1,4 @@
-## Memulai
+## Dokumentasi
 * [Instalasi](https://github.com/arijulianto/ajn-framework/wiki/Instalasi)
 * [Struktur Direktori](https://github.com/arijulianto/ajn-framework/wiki/Struktur-Direktori)
 * [Konfigurasi](https://github.com/arijulianto/ajn-framework/wiki/Konfigurasi)
@@ -10,12 +10,10 @@
 * [Plugin](https://github.com/arijulianto/ajn-framework/wiki/Plugin)
 * [Administrator](https://github.com/arijulianto/ajn-framework/wiki/Admin-Panel)
 
-## Memulai Instalasi
-* Konfigurasi
-* Membuat Modul Website
-* Membuat Web Service
-* Mengelola Template
-* Menggunakan Plugin
+## Variabel dan Environmen
+* Variabel Bawaan
+* Environmen
+* Seting Dinamis
 
 ## Tutorial Frontend (Website)
 * Memulai Setup
