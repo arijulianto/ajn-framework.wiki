@@ -4,8 +4,9 @@
 * [Konfigurasi](https://github.com/arijulianto/ajn-framework/wiki/Konfigurasi)
 * [Module](https://github.com/arijulianto/ajn-framework/wiki/Module)
 * [REST API (Web Service)](https://github.com/arijulianto/ajn-framework/wiki/REST-API-(Web-Service))
+* [Library](https://github.com/arijulianto/ajn-framework/wiki/Library)
 * [Plugin](https://github.com/arijulianto/ajn-framework/wiki/Plugin)
-* Administrator
+* [Administrator](https://github.com/arijulianto/ajn-framework/wiki/Admin-Panel)
 * Tutorial Frontend (Website)
 
 ## Memulai Instalasi
