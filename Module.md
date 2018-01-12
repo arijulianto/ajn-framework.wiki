@@ -10,15 +10,15 @@ Misal bikin module karyawan, cukup bikin folder `karyawan `dan buat sebuah file 
 
 Jadi untuk pemanggilan link-link kebawahnya semua dikontrol di file `index.php` dengan melakukan include file. Berikut adalah beberapa pola URL dari sebuah module (dari sebuah web yg disimpan di folder `myweb`)
 
-* http://domain/myweb/module
-* http://domain/myweb/module/slug
-* http://domain/myweb/module/slug.html
-* http://domain/myweb/module/slug.(htm|xml|json)
+a. http://domain/myweb/module
+a. http://domain/myweb/module/slug
+a. http://domain/myweb/module/slug.html
+a. http://domain/myweb/module/slug.(htm|xml|json)
 
 **Keterangan**
 
 pola a) adalah memanggil modul utama (file `index.php`)
-pola b) memanggil file `index.php` juga. Naah `slug `disini tidak dibatasi kedalamannya, bisa str1/str2/str3 dst bahkan diujungnya bisa dikasih 4 ekstensi:
+pola b) memanggil file `index.php` juga. Naah `slug `disini tidak dibatasi kedalamannya, bisa `str1/str2/str3` dst bahkan diujungnya bisa dikasih 4 ekstensi:
 
 * `.html` adalah ekstensi default URL dimana keberadaan ekstensi .html ini opsional alias tidak berpengaruh apa-apa, dalam hal ini pola b) dan c) adalah sama saja
 * `.htm` adalah ekstensi untuk file HTML standalone tanpa memanggil header dan footer
@@ -27,7 +27,7 @@ pola b) memanggil file `index.php` juga. Naah `slug `disini tidak dibatasi kedal
 
 Jadi ada 3 ekstensi file web service yaitu `htm`, `xml `dan `json`. Ketiganya cara buatnya sama yakni
 
-`**ekstensi.namaSlug1.php**`
+**`ekstensi.namaSlug1.php`**
 
 contoh: 
 * `json.data.php` maka memanggilnya [http://domain/myweb/module/data.json](#)
@@ -36,7 +36,7 @@ contoh:
 
 yang unik adalah ketika kita menambahkan slug (sampai kedalaman berapapun) dapat langsung dipanggil. Contoh
 
-`**http://domain/myweb/module/data/detail/123.json**`
+**`http://domain/myweb/module/data/detail/123.json`**
 
 dari sini kita ambil bagiannya saja
 
@@ -46,7 +46,8 @@ Penjelasan cara memanggil bagian-bagiannya adalah seperti berikut
 
 **Bagian                   Keterangan & Cara Panggil di PHP**
 
-module	=>   nama modulnya (panggil dengan variabel constata MODULE) 
+module	=>   nama modulnya (panggil dengan variabel constata `MODULE`) 
+
 data 	=>   $slug1
 
 detail 	=>   $slug2
