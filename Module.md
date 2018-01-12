@@ -11,9 +11,12 @@ Misal bikin module karyawan, cukup bikin folder `karyawan `dan buat sebuah file 
 Jadi untuk pemanggilan link-link kebawahnya semua dikontrol di file `index.php` dengan melakukan include file. Berikut adalah beberapa pola URL dari sebuah module (dari sebuah web yg disimpan di folder `myweb`)
 
 a. http://domain/myweb/module
-a. http://domain/myweb/module/slug
-a. http://domain/myweb/module/slug.html
-a. http://domain/myweb/module/slug.(htm|xml|json)
+
+b. http://domain/myweb/module/slug
+
+c. http://domain/myweb/module/slug.html
+
+d. http://domain/myweb/module/slug.(htm|xml|json)
 
 **Keterangan**
 
