@@ -4,9 +4,6 @@ AJN Framework dibangun dari beberapa file dan folder yang mana ada folder untuk 
 - .htaccess
 - index.php
 + _media
-  + attachment
-  + images
-  + slider
 + _module
   + home
     - index.php
@@ -14,12 +11,13 @@ AJN Framework dibangun dari beberapa file dan folder yang mana ada folder untuk 
     - data.php
     - index.php
 + _template
-  - header.php
-  - footer.php
+  + default
+    - header.php
+    - footer.php
+  + theme
+    - header.php
+    - footer.php
 + _plugin
-  - class.client.php
-  - class.combo.php
-  - class.upload.php
 + _system
   + config
     - database.php
