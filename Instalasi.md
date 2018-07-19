@@ -3,7 +3,8 @@ Untuk tahapan instalasi. Silahkan lakukan clone atau download master project AJN
 ## Installasi AJN Framework
 * Download framework versi terbaru di [sini](https://github.com/arijulianto/ajn-framework/archive/master.zip)
 * Extract `ajn-framework-master.zip` ke folder yang diinginkan (htdocs atau www atau lokasi lain yang diinginkan)
-* Ubah <project-folder> dengan nama folder sesuai nama folder project
+* Atau dengan clone `git clone https://github.com/arijulianto/ajn-framework.git`
+* Ubah <project-folder> dengan nama folder sesuai nama folder project (ketika tahap development selesai)
 
 ## Setting Website
 **1. `.htaccess` file**
