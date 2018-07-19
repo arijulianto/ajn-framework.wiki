@@ -14,3 +14,7 @@ AJN Framework mendukung beberapa jenis database
 * MySQL
 * SQL Server (partial)
 * SQLite (segera)
+
+Agar project ANda terhubung dengan database, lakukan konfigurasi berikut
+
+* File `<project-folder>/_system/config/website.php`
