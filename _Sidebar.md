@@ -6,6 +6,7 @@
 * [Template](https://github.com/arijulianto/ajn-framework/wiki/Template)
 * [Asset & Media](https://github.com/arijulianto/ajn-framework/wiki/Asset-&-Media)
 * [REST API (Web Service)](https://github.com/arijulianto/ajn-framework/wiki/REST-API-(Web-Service))
+* [Database](https://github.com/arijulianto/ajn-framework/wiki/Database)
 * [Library](https://github.com/arijulianto/ajn-framework/wiki/Library)
 * [Plugin](https://github.com/arijulianto/ajn-framework/wiki/Plugin)
 * [Administrator](https://github.com/arijulianto/ajn-framework/wiki/Admin-Panel)
