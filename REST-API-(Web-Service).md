@@ -17,9 +17,9 @@ Untuk bekerja di webservice sangat mudah. Berikut adalah tahapan pembuatan file 
 
 Contoh:
 
-(a)  `http://domain/api/siswa.json`
+(a)  http://domain/api/siswa.json
 
-(b)  `http://domain/api/siswa/123.json`
+(b)  http://domain/api/siswa/123.json
 
 Kedua link api di atas mempunyai 2 fungsi berbeda. Untuk contoh (a) digunakan untuk mengambil data siswa, adapun yang (b) untuk melihat detail siswa dengan id `123`. Meskipun secara pola URL berbeda, tapi pada intinya akan memanggil file yang sama, yakni `json.siswa.php`.
 
@@ -37,17 +37,17 @@ Berikut adalah aturan untuk web service otomatis
 
 ### http://domain/module/data.json
 
-_GET (Request Method GET)_
+**_GET (Request Method GET)_**
 
 Akan menampilkan semua field yang ada di table/view `view_module`, `tbl_module`, atau `module`. Adapun parameter yang berlaku di request ini adalah
 
-* **fields **: digunakan untuk filter field apa saja yang diambil
+* **fields** : digunakan untuk filter field apa saja yang diambil
 
 Gunakan dash ( - ) sebagai pengganti as.
 
 Contoh: http://domain/siswa/data.json?fields=nis,nama,gender
 
-* **params **: digunakan untuk filter kondisi query (where)
+* **params** : digunakan untuk filter kondisi query (where)
 
 Simbol yang berlaku:
 
@@ -76,46 +76,46 @@ Contoh: http://domain/siswa/data.json?count=10
 
 Format yang didukung:
 
-- date(format--field_tanggal) : format menggunakan format PHP
+- `date(format--field_tanggal)` : format menggunakan format PHP
 
-- number(field_number[,*ndec]) : akan diformat menjadi format angka Indonesia
+- `number(field_number[,*ndec])` : akan diformat menjadi format angka Indonesia
 
-_POST (Request Method POST)_
+**_POST (Request Method POST)_**
 
 Digunakan untuk melakukan input/tambah data baru. Adapun parameter yang dikirim sebagai POST data adalah sesuai nama field di tabel
 
 ### http://domain/module/post.json
 
-_POST (Request Method POST)_
+**_POST (Request Method POST)_**
 
-Digunakan untuk melakukan input/tambah data bar uke table module. Adapun parameter yang dikirim sebagai POST data adalah sesuai nama field di tabel
+Digunakan untuk melakukan input/tambah data baru ke table `module`. Adapun parameter yang dikirim sebagai POST data adalah sesuai nama field di tabel
 
 ### http://domain/siswa/id/123.json
 
-_GET (Request Method GET)_
+**_GET (Request Method GET)_**
 
-Mengambil data dari table siswa yang id nya 123 (field id harus “id” diikuti nama table, dalam kasus ini idsiswa)
+Mengambil data dari table `siswa `yang id nya `123 `(field id harus “id” diikuti nama table, dalam kasus ini idsiswa)
 
 _PUT (Request Method PUT)_
 
-Melakukan update table siswa yang id nya 123, adapun data yang diupdate adalah yang dikirim pada request data PUT
+Melakukan update table `siswa `yang id nya `123`, adapun data yang diupdate adalah yang dikirim pada request data PUT
 
-_DELETE (Request Method DELETE)_
+**_DELETE (Request Method DELETE)_**
 
-Menghapus data dari table siswa yang id nya 123
+Menghapus data dari table `siswa `yang id nya `123`
 
 ### http://domain/siswa/data/nis/123.json
 
-_GET (Request Method GET)_
+**_GET (Request Method GET)_**
 
-Mengambil data dari table siswa yang nis nya 123 (field id harus “id” diikuti nama table, dalam kasus ini idsiswa)
+Mengambil data dari table `siswa `yang nis nya `123 `(field id harus “id” diikuti nama table, dalam kasus ini idsiswa)
 
-_PUT (Request Method PUT)_
+**_PUT (Request Method PUT)_**
 
-Melakukan update table siswa yang nis nya 123, adapun data yang diupdate adalah yang dikirim pada request data PUT
+Melakukan update table `siswa `yang nis nya `123`, adapun data yang diupdate adalah yang dikirim pada request data PUT
 
-_DELETE (Request Method DELETE)_
+**_DELETE (Request Method DELETE)_**
 
-Menghapus data dari table siswa yang nis nya 123
+Menghapus data dari table `siswa `yang nis nya `123`
 
 Catatan: nis adalah field yang ada didalam table siswa, silahkan diganti sesuai kebutuhan
