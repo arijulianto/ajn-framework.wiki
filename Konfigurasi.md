@@ -17,4 +17,4 @@ AJN Framework mendukung beberapa jenis database
 
 Agar project ANda terhubung dengan database, lakukan konfigurasi berikut
 
-* File `<project-folder>/_system/config/website.php`
+* File `<project-folder>/_system/config/database.php`
